@@ -1,0 +1,11 @@
+company,year,Price,kms_driven,fuel_type
+Maruti,2014,400000,145500 kms,Diesel
+Hyundai,2014,325000,120000 kms,Petrol
+Honda,2010,575000,90000 kms,Petrol
+Maruti,2017,600000,169000 kms,Diesel
+Hyundai,2016,300000,140000 kms,Diesel
+Honda,2013,450000,50000 kms,Petrol
+Maruti,2011,200000,50000 kms,Petrol
+Hyundai,2015,500000,100000 kms,Diesel
+Honda,2012,350000,60000 kms,Petrol
+Maruti,2016,550000,120000 kms,Diesel
